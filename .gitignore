@@ -1,0 +1,16 @@
+# Python virtual environment
+venv/
+env/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Outputs and saved plots
+outputs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code settings
+.vscode/
