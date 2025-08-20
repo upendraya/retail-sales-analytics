@@ -1,16 +1,12 @@
-# Python virtual environment
-venv/
+# Virtual environment
 env/
+venv/
 
-# Jupyter notebook checkpoints
-.ipynb_checkpoints/
+# Large model files
+outputs/ml_model/
 
-# Outputs and saved plots
-outputs/
+# Data folder
+data/
 
-# Python cache
-__pycache__/
-*.pyc
-
-# VS Code settings
-.vscode/
+# Jupyter checkpoints
+*.ipynb_checkpoints
