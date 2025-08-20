@@ -1,12 +1,38 @@
-# Virtual environment
+# Virtual environments
 env/
 venv/
 
-# Large model files
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Large model output files
 outputs/ml_model/
 
-# Data folder
+# Data folders
 data/
+*.csv
+*.tsv
+*.h5
+*.pkl
 
-# Jupyter checkpoints
+# Jupyter Notebook checkpoints
 *.ipynb_checkpoints
+
+# Logs and temporary files
+logs/
+*.log
+tmp/
+*.tmp
+
+# Environment and configuration files
+*.env
+.env.*
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# PyCharm / VSCode settings
+.idea/
+.vscode/
