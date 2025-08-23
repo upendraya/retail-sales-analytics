@@ -5,24 +5,24 @@ import joblib
 import os
 from PIL import Image
 
-# -----------------------------
+
 # 1. App title
-# -----------------------------
+
 st.title("Retail Sales Analysis Dashboard")
 st.write("View sales trends and predict weekly sales for stores & departments.")
 
-# -----------------------------
+
 # 2. Load Random Forest Model
-# -----------------------------
+
 model_path = os.path.join('outputs','ml_model','rf_sales_model.pkl')
 if os.path.exists(model_path):
     model = joblib.load(model_path)
 else:
     st.error(f"Model file not found at {model_path}. Please check the path.")
 
-# -----------------------------
+
 # 3. Show Phase 5 plots
-# -----------------------------
+
 st.header("Sales Visualizations")
 plots_folder = os.path.join('outputs','phase5_store_dept_analysis')
 if os.path.exists(plots_folder):
@@ -37,9 +37,9 @@ if os.path.exists(plots_folder):
 else:
     st.warning(f"Plots folder not found at {plots_folder}")
 
-# -----------------------------
+
 # 4. Sales Prediction
-# -----------------------------
+
 st.header("Predict Weekly Sales")
 
 store = st.number_input("Store", min_value=1, max_value=111)
