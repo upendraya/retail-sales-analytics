@@ -6,7 +6,9 @@ End-to-end retail sales analysis, visualization, and forecasting using Python, M
 # Retail Sales Analysis Project
 
 This project analyzes retail sales data to discover trends, KPIs, and insights for business growth.  
-It includes both interactive notebooks and Python scripts for feature engineering and analysis.
+It includes both interactive notebooks and Python scripts for feature engineering and analysis. 
+
+It uses the dataset from "https://www.kaggle.com/datasets/mohammadtalib786/retail-sales-dataset?select=retail_sales_dataset.csv"
 
 
 ## Folder Structure
@@ -33,4 +35,4 @@ It includes both interactive notebooks and Python scripts for feature engineerin
 3. Exploratory data analysis  
 4. KPI calculation  
 5. Visualization and insights
->>>>>>> 8be844f (End-to-end retail sales analysis, visualization, and forecasting using Python, ML, and Streamlit.)
+ (End-to-end retail sales analysis, visualization, and forecasting using Python, ML, and Streamlit.)
