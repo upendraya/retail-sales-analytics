@@ -37,3 +37,4 @@ Thumbs.db
 # PyCharm / VSCode settings
 .idea/
 .vscode/
+/data
