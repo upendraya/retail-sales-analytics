@@ -15,6 +15,7 @@ data/
 *.tsv
 *.h5
 *.pkl
+outputs/ml_model/*.pkl
 
 # Jupyter Notebook checkpoints
 *.ipynb_checkpoints
